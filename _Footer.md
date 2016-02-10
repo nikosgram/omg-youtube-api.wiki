@@ -1,1 +1,1 @@
-Build Status: [![Build Status](https://travis-ci.org/nikosgram13/youtube-api.svg?branch=master)](https://travis-ci.org/nikosgram13/youtube-api)
+Build Status: [![Build Status](https://travis-ci.org/nikosgram13/omg-youtube-api.svg?branch=master)](https://travis-ci.org/nikosgram13/omg-youtube-api)
